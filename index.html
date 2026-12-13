@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Privacy policy for BackStamp, the travel-expense tracker for Android. No account, no server: your missions, expenses and receipts stay on your phone.">
+<title>Privacy policy · BackStamp</title>
+<style>
+  @font-face { font-family: "Space Grotesk"; src: url("fonts/SpaceGrotesk-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Space Grotesk"; src: url("fonts/SpaceGrotesk-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+  @font-face { font-family: "Space Grotesk"; src: url("fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+  @font-face { font-family: "IBM Plex Mono"; src: url("fonts/IBMPlexMono-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "IBM Plex Mono"; src: url("fonts/IBMPlexMono-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+
+  :root {
+    --ground: #F4F5F7;
+    --card: #FFFFFF;
+    --line: #E2E4E9;
+    --ink: #15171C;
+    --muted: #5B616E;
+    --accent: #2563EB;
+    --sans: "Space Grotesk", system-ui, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #0F1115;
+      --card: #1A1D23;
+      --line: #2A2E36;
+      --ink: #ECEEF2;
+      --muted: #9AA0AC;
+      --accent: #60A5FA;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 16px; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font: 400 17px/1.65 var(--sans);
+  }
+  .wrap { max-width: calc(68ch + 64px); margin: 0 auto; padding: 40px 16px 64px; }
+
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+
+  .skip { position: absolute; left: 16px; top: -48px; background: var(--card); padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; }
+  .skip:focus { top: 16px; }
+
+  header { display: flex; align-items: center; gap: 20px; margin: 0 0 28px; }
+  header svg { flex: none; width: 120px; height: 120px; color: var(--accent); }
+  .app { margin: 0; font: 600 13px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  h1 { margin: 2px 0 6px; font-size: 40px; line-height: 1.1; font-weight: 700; letter-spacing: -.02em; }
+  .updated { margin: 0; font: 400 14px/1.4 var(--mono); color: var(--muted); }
+
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; margin: 0 0 16px; }
+  .card > :first-child { margin-top: 0; }
+  .card > :last-child { margin-bottom: 0; }
+
+  h2 { font-size: 21px; line-height: 1.3; font-weight: 700; margin: 0 0 10px; display: flex; align-items: baseline; }
+  .num { flex: none; font: 600 14px/1 var(--mono); color: var(--accent); margin-right: 10px; }
+  p { margin: 12px 0; }
+  ul { margin: 12px 0; padding-left: 22px; }
+  li { margin: 6px 0; }
+  li::marker { color: var(--muted); }
+  strong { font-weight: 700; }
+  code { font: 400 .88em var(--mono); background: var(--ground); border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; }
+
+  .short { border-color: var(--accent); }
+  .short h2 { font: 600 13px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  .short li { margin: 8px 0; }
+
+  nav h2 { font: 600 13px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  nav ol { margin: 0; padding: 0; list-style: none; columns: 2 16em; column-gap: 24px; }
+  nav li { margin: 0 0 4px; break-inside: avoid; font-size: 15px; }
+  nav .num { font-size: 12px; margin-right: 8px; }
+
+  footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font: 400 13px/1.6 var(--mono); }
+  footer p { margin: 4px 0; }
+
+  @media (max-width: 480px) {
+    .wrap { padding-top: 24px; }
+    header { gap: 14px; }
+    header svg { width: 88px; height: 88px; }
+    h1 { font-size: 30px; }
+    .card { padding: 16px 18px; border-radius: 12px; }
+    h2 { font-size: 19px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to policy</a>
+<div class="wrap">
+  <header>
+    <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+      <defs>
+        <path id="rim" d="M60,60 m-41.5,0 a41.5,41.5 0 1,1 83,0 a41.5,41.5 0 1,1 -83,0"/>
+      </defs>
+      <circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <text style="font: 600 10px var(--mono)" fill="currentColor">
+        <textPath href="#rim" textLength="258" lengthAdjust="spacing">BACKSTAMP · PRIVACY · 2026 ·</textPath>
+      </text>
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".55">
+        <path d="M31,50 q7,-5 14,0 t14,0 t14,0 t14,0 t14,0"/>
+        <path d="M31,60 q7,-5 14,0 t14,0 t14,0 t14,0 t14,0"/>
+        <path d="M31,70 q7,-5 14,0 t14,0 t14,0 t14,0 t14,0"/>
+      </g>
+      <text x="60" y="65.5" text-anchor="middle" fill="currentColor" style="font: 600 15px var(--mono); stroke: var(--ground); stroke-width: 5px; paint-order: stroke">BSP</text>
+    </svg>
+    <div>
+      <p class="app">BackStamp</p>
+      <h1>Privacy policy</h1>
+      <p class="updated">Last updated 13 December 2026</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="card short" aria-labelledby="in-short">
+      <h2 id="in-short">In short</h2>
+      <ul>
+        <li>There is no account and no sign-in, and we run no server.</li>
+        <li>Your missions, expenses, receipts and profile stay on your phone.</li>
+        <li>Only two things talk to Google: ads (with your consent where the law requires it) and receipt scanning, which runs on your phone. Your receipts never leave it.</li>
+        <li>Nothing leaves the app unless you export or share it, and you choose where it goes.</li>
+        <li>Uninstalling the app deletes everything it stored.</li>
+      </ul>
+    </section>
+
+    <nav class="card" aria-labelledby="toc">
+      <h2 id="toc">Contents</h2>
+      <ol>
+        <li><a href="#who"><span class="num">01</span>Who we are</a></li>
+        <li><a href="#stored"><span class="num">02</span>Data stored on your phone</a></li>
+        <li><a href="#camera"><span class="num">03</span>Camera, photos and files</a></li>
+        <li><a href="#scanning"><span class="num">04</span>Receipt scanning</a></li>
+        <li><a href="#ads"><span class="num">05</span>Advertising and consent</a></li>
+        <li><a href="#backups"><span class="num">06</span>Backup files</a></li>
+        <li><a href="#reports"><span class="num">07</span>PDF reports</a></li>
+        <li><a href="#network"><span class="num">08</span>Network connections</a></li>
+        <li><a href="#children"><span class="num">09</span>Children</a></li>
+        <li><a href="#security"><span class="num">10</span>Data security</a></li>
+        <li><a href="#choices"><span class="num">11</span>Your choices and deleting your data</a></li>
+        <li><a href="#changes"><span class="num">12</span>Changes to this policy</a></li>
+        <li><a href="#contact"><span class="num">13</span>Contact</a></li>
+      </ol>
+    </nav>
+
+    <section class="card" id="who" aria-labelledby="who-h">
+      <h2 id="who-h"><span class="num">01</span>Who we are</h2>
+      <p>BackStamp (&ldquo;the app&rdquo;) is a personal travel-expense tracker for Android. It is made by an independent developer (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy explains what data the app handles, where it is kept and what, if anything, leaves your phone. You can reach us at the address in <a href="#contact">Contact</a>.</p>
+    </section>
+
+    <section class="card" id="stored" aria-labelledby="stored-h">
+      <h2 id="stored-h"><span class="num">02</span>Data stored on your phone</h2>
+      <p>The app keeps everything it needs on your phone. It has no account, we run no server, and we never receive your data. It stores:</p>
+      <ul>
+        <li><strong>Missions and expenses</strong>: names, cities and countries, dates, amounts, budgets, currencies, merchants, categories, notes, sharing details and the text read from your receipts.</li>
+        <li><strong>Receipt files</strong>: the photos, scans and PDFs you attach, copied into the app&rsquo;s private storage.</li>
+        <li><strong>Profile and settings</strong>: your name and email address (both optional), funding sources, default currency, language and theme. These are kept in encrypted storage on your phone. Your name and email are used only to fill in your reports.</li>
+      </ul>
+      <p>The app opts out of Android&rsquo;s cloud backup, so this data is not copied to your Google account.</p>
+    </section>
+
+    <section class="card" id="camera" aria-labelledby="camera-h">
+      <h2 id="camera-h"><span class="num">03</span>Camera, photos and files</h2>
+      <p>The app uses the camera only so you can scan or photograph a receipt. Photos, PDFs and backup files are opened through Android&rsquo;s system picker, so the app only sees the items you choose. Each receipt you add is copied into the app&rsquo;s private storage.</p>
+    </section>
+
+    <section class="card" id="scanning" aria-labelledby="scanning-h">
+      <h2 id="scanning-h"><span class="num">04</span>Receipt scanning</h2>
+      <p>Scanning uses Google ML Kit and Google Play services. The document scanner and the text recognition both run on your phone. Receipt images and the text read from them are processed there and are never uploaded, to us or to anyone else.</p>
+      <p>To do this, Google Play services may download the scanner and recognition models and may send Google anonymous usage and performance metrics about them. This is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    </section>
+
+    <section class="card" id="ads" aria-labelledby="ads-h">
+      <h2 id="ads-h"><span class="num">05</span>Advertising and consent</h2>
+      <p>The app shows a banner ad served by Google AdMob. Before any ad is requested, the app asks Google&rsquo;s consent platform (User Messaging Platform) whether your consent is needed where you live, for example in the EEA, the UK and some US states. If it is, a consent form appears. Ads are requested only once the consent platform reports that they are allowed. If you decline personalised ads, Google shows only non-personalised or limited ads.</p>
+      <p>To serve ads, Google may collect your device&rsquo;s advertising ID, IP address and how you interact with ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      <p>You can reset or delete your advertising ID in your phone&rsquo;s Android settings, under Privacy and Ads. The app has no screen for reopening the consent form yet. To answer it again, clear the app&rsquo;s storage in Android settings or reinstall the app. This also deletes your data, so export your missions first.</p>
+    </section>
+
+    <section class="card" id="backups" aria-labelledby="backups-h">
+      <h2 id="backups-h"><span class="num">06</span>Backup files</h2>
+      <p>You can export one or more missions as a <code>.backstamp</code> file and import it on another phone. The file is created only when you ask for it and is passed to the Android share sheet, where you choose the destination: email, a messaging app, a cloud drive and so on. From then on, that service&rsquo;s privacy terms apply. To import, you pick the file yourself.</p>
+      <p>A backup file contains the exported missions, their expenses and receipt files, including notes, the text read from receipts and each mission&rsquo;s funding source. It does not contain your profile name, email address or app settings. The file is not encrypted, so keep it somewhere you trust.</p>
+    </section>
+
+    <section class="card" id="reports" aria-labelledby="reports-h">
+      <h2 id="reports-h"><span class="num">07</span>PDF reports</h2>
+      <p>Expense reports are built on your phone. A report includes your name and email address if you have entered them in your profile, along with the mission&rsquo;s expenses and receipts. It leaves the app only when you share or print it.</p>
+    </section>
+
+    <section class="card" id="network" aria-labelledby="network-h">
+      <h2 id="network-h"><span class="num">08</span>Network connections</h2>
+      <p>The app connects to nothing of ours. Its only network traffic goes to Google:</p>
+      <ul>
+        <li><strong>Google AdMob and the User Messaging Platform</strong>, for ads and consent (<a href="#ads">section 5</a>).</li>
+        <li><strong>Google Play services for ML Kit</strong>, for scanner and recognition models and anonymous metrics (<a href="#scanning">section 4</a>).</li>
+      </ul>
+      <p>All of it is encrypted in transit. None of it contains your missions, expenses or receipts.</p>
+    </section>
+
+    <section class="card" id="children" aria-labelledby="children-h">
+      <h2 id="children-h"><span class="num">09</span>Children</h2>
+      <p>The app is not directed to children, and we do not knowingly collect data from children under the age set by the law where they live.</p>
+    </section>
+
+    <section class="card" id="security" aria-labelledby="security-h">
+      <h2 id="security-h"><span class="num">10</span>Data security</h2>
+      <p>Data on your phone is protected by Android&rsquo;s app sandbox and by your screen lock. Because we run no server, there is no database of ours that could be breached.</p>
+    </section>
+
+    <section class="card" id="choices" aria-labelledby="choices-h">
+      <h2 id="choices-h"><span class="num">11</span>Your choices and deleting your data</h2>
+      <p>You control your data directly. You can edit or delete any mission or expense in the app, and uninstalling the app deletes everything it stored. Files you have already exported or shared, such as backups or reports, are not affected. For data collected by Google for ads, use the choices described in <a href="#ads">section 5</a> and Google&rsquo;s links there.</p>
+    </section>
+
+    <section class="card" id="changes" aria-labelledby="changes-h">
+      <h2 id="changes-h"><span class="num">12</span>Changes to this policy</h2>
+      <p>We may update this policy. The date at the top shows the latest change.</p>
+    </section>
+
+    <section class="card" id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h"><span class="num">13</span>Contact</h2>
+      <!-- Contact email: the only place it appears. Change both the href and the text. -->
+      <p>Questions about this policy or your data: <a href="mailto:info@mytravelexpenses.com"><strong>info@mytravelexpenses.com</strong></a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 BackStamp. All rights reserved.</p>
+    <p>Last updated 13 December 2026 &middot; <a href="#contact">Contact</a></p>
+  </footer>
+</div>
+</body>
+</html>
